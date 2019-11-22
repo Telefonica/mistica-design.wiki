@@ -3,8 +3,6 @@
 Master = Producción  
 Release-X.X.X = Versión en desarrollo  
 
-Una vez ya sabes cuándo va a salir la nueva versión, es decir, cuando se va a sustituir la master por la nueva versión, los pasos que tienes que seguir son los siguientes.
-
 # Nueva branch release
 Cada vez que vayamos a hacer una release, sea un hotfix o sea de una nuevo componente a integrar tendremos que crear en Kactus una nueva rama que se llame `release-1.20.5` (siendo los números la versión a la que corresponda esa rama.
 
