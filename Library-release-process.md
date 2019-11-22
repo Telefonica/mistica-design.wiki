@@ -5,6 +5,11 @@ Release-X.X.X = Versión en desarrollo
 
 Una vez ya sabes cuándo va a salir la nueva versión, es decir, cuando se va a sustituir la master por la nueva versión, los pasos que tienes que seguir son los siguientes.
 
+# Nueva branch release
+Cada vez que vayamos a hacer una release, sea un hotfix o sea de una nuevo componente a integrar tendremos que crear en Kactus una nueva rama que se llama `release-VERSION` siendo `VERSION = X.X.X`  
+
+`release-1.20.5`
+
 # Release con Kactus
 ## 1. Colocate en la branch que quieres _relesear_
 ## 2. Asegurarte que está todo correcto para hacer la release
