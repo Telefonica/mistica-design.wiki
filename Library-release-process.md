@@ -13,9 +13,9 @@ Justo después, una vez creada, modifica el archivo readme.md que hay en la raiz
 # Release con Kactus
 ## 1. Colocate en la branch que quieres _relesear_
 ## 2. Asegurarte que está todo correcto para hacer la release
-— Que al abrir un archivo que ya usa Mística, siguen los componentes enlazados a esta nueva release.  
-— Que se han solucionado correctamente los cambios que vas a implementar (en caso de hotfix)  
-— Que al haber cambiado de branch los sketch se han generado bien y no se han mezclado sketches de una branch y otra. (para esto, siempre es bueno asegurarte y darle a regenerate sketch file)  
+* Que al abrir un archivo que ya usa Mística, siguen los componentes enlazados a esta nueva release.  
+* Que se han solucionado correctamente los cambios que vas a implementar (en caso de hotfix)  
+* Que al haber cambiado de branch los sketch se han generado bien y no se han mezclado sketches de una branch y otra. (para esto, siempre es bueno asegurarte y darle a regenerate sketch file)  
 
 ## 3. Hacer pull request
 Cuando ya está todo correcto, simplemente tendremos que hacer una pull request de la branch a relesear >a  master. Así la master será la de producción.
