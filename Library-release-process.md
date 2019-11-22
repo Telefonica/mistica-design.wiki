@@ -54,7 +54,7 @@ En estos archivos tendrás que cambiar el día y el mes en la `línea 14` y la v
 Guarda cada archivo.
 
 ## 6. Changelog
-En este documento de Dropbox copia y el primer changelog que hay y lo pegas abajo, en el listado de changelog anteriores. Cambia la versión del primer changelog y añade las cosas que han cambiado.
+[En este paper de Dropbox](https://paper.dropbox.com/doc/Changelog-Mistica-Design-System-il1pWXaGur0Nm88P831X2), copia el primer changelog que hay y lo pegas abajo, en el listado de changelog anteriores. Cambia la versión del primer changelog y añade las cosas que han cambiado.
 
 Para saber qué cosas han cambiando, puedes ir a los commits de la branch que has releaseado y verás que cada commit explica que ha pasado, no hace falta que pongas cada commits sino los más importantes.
 
