@@ -1,17 +1,18 @@
-# Recordemos
+## Recordemos
 
 Master = Producción  
 Release-X.X.X = Versión en desarrollo  
 
 Una vez ya sabes cuándo va a salir la nueva versión, es decir, cuando se va a sustituir la master por la nueva versión, los pasos que tienes que seguir son los siguientes.
 
-1. Colocate en la branch que quieres _relesear_
-2. Asegurarte que está todo correcto para hacer la release
+# Release con Kactus
+## 1. Colocate en la branch que quieres _relesear_
+## 2. Asegurarte que está todo correcto para hacer la release
 — Que al abrir un archivo que ya usa Mística, siguen los componentes enlazados a esta nueva release.
 — Que se han solucionado correctamente los cambios que vas a implementar (en caso de hotfix)
 — Que al haber cambiado de branch los sketch se han generado bien y no se han mezclado sketches de una branch y otra. (para esto, siempre es bueno asegurarte y darle a regenerate sketch file)
 
-3. Hacer pull request
+## 3. Hacer pull request
 Cuando ya está todo correcto, simplemente tendremos que hacer una pull request de la branch a relesear >a  master. Así la master será la de producción.
 
 Una pull request necesita de aprobación de @yayo
@@ -29,7 +30,23 @@ En esta carpeta encontraremos los archivos de sketch con carpetas que se llaman 
 
 PARA.
 
-Quédate aquí, pero abre otra ventana del finder y te vas a Dropbox, haz una copia de los archivos actuales de la librería `Dropbox > Design Core > System > Libraries` y los pegas dentro de Old versions, creando una carpeta correspondiente a la versión. En dropbox no hacemos copia de absolutamente todas las versiones, sino de la versión más reciente de cada Minor version.
+Quédate aquí, pero abre otra ventana del finder y te vas a Dropbox, haz una **copia** _(importante lo de copiar! nunca cortar)_ de los archivos actuales de la librería `Dropbox > Design Core > System > **Libraries**` y los pegas dentro de Old versions, creando una carpeta correspondiente a la versión. En dropbox no hacemos copia de absolutamente todas las versiones, sino de la versión más reciente de cada Minor version. Así tendremos un backup por versiones y no habrá peligro.
+
+Una vez hecha la copia, volvemos a la otra ventana de Finder y copiamos los archivos de sketch de Kactus a su correspondiente ruta en dropbox. Nos preguntará si queremos reemplazar los archivos existentes, dile que SI. (haciendo la copia anterior no pasa nada)
+
+Una vez copiado todas las librerías y reemplazadas, si nos fijamos en el tamaño de las librerías resulta que pesan muchísimo, y esto es culpa de Kactus, que hace que duplique incluso triplique el peso de una librería, pero tiene muy fácil solución.
+
+Simplemente abre todas las librerías de dropbox (las que acabas de reemplazar) y haz alguna acción en el documento (por ejemplo, crear un rectángulo y borrarlo) y guarda. Esto ya hará que el peso del archivo se reduzca muchísimo! Es importante para que la gente no tenga librerías mega pesadas en sus ordenadores.
+
+## 5. Mandar la release a los equipos externos
+
+Ahora falta hacer que a las diseñadores y diseñadores les llegue la nueva release. Para esto, en la ruta `Dropbox > Design Core > System > Libraries > **RSS**` encontrarás 1 archivo .xml por cada librería.
+
+Selecciona todos y ábrelo con tu editor de código favorito.
+
+En estos archivos tendrás que cambiar el día y el mes en la `línea 14` y la versión en la `linea 15` en cada uno de los archivos. La versión, la que toque según Kactus.
+
+
 
 
 
