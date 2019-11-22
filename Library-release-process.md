@@ -1,7 +1,7 @@
 # Recordemos
 
-Master = Producción
-Release-X.X.X = Versión en desarrollo
+Master = Producción  
+Release-X.X.X = Versión en desarrollo  
 
 Una vez ya sabes cuándo va a salir la nueva versión, es decir, cuando se va a sustituir la master por la nueva versión, los pasos que tienes que seguir son los siguientes.
 
