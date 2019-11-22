@@ -19,7 +19,7 @@ Una pull request necesita de aprobación de @yayo
 
 Una vez hecha la pull request, ya podríamos exportar los archivos para pasarlos a Dropbox.
 
-4. Pasar los archivos a Dropbox
+## 4. Pasar los archivos a Dropbox
 En dropbox están los archivos que se instalan los diseñadores a la hora de usar Mística.
 
 ¿Por qué están en Dropbox? Básicamente necesitamos que los archivos estén alojados en algún sitio y nos permita un enlace de descarga directa, sin problemas de seguridad.
@@ -28,7 +28,7 @@ Colocados en la branch que queremos releasear, y comprobado que todo esté corre
 
 En esta carpeta encontraremos los archivos de sketch con carpetas que se llaman igual que cada archivo.
 
-PARA.
+**PARA.**
 
 Quédate aquí, pero abre otra ventana del finder y te vas a Dropbox, haz una **copia** _(importante lo de copiar! nunca cortar)_ de los archivos actuales de la librería `Dropbox > Design Core > System > **Libraries**` y los pegas dentro de Old versions, creando una carpeta correspondiente a la versión. En dropbox no hacemos copia de absolutamente todas las versiones, sino de la versión más reciente de cada Minor version. Así tendremos un backup por versiones y no habrá peligro.
 
@@ -46,6 +46,17 @@ Selecciona todos y ábrelo con tu editor de código favorito.
 
 En estos archivos tendrás que cambiar el día y el mes en la `línea 14` y la versión en la `linea 15` en cada uno de los archivos. La versión, la que toque según Kactus.
 
+Guarda cada archivo.
+
+## 6. Changelog
+En este documento de Dropbox copia y el primer changelog que hay y lo pegas abajo, en el listado de changelog anteriores. Cambia la versión del primer changelog y añade las cosas que han cambiado.
+
+Para saber qué cosas han cambiando, puedes ir a los commits de la branch que has releaseado y verás que cada commit explica que ha pasado, no hace falta que pongas cada commits sino los más importantes.
+
+Por último, escribe en #designsystem del Slack de Novum y del Slack de Telefonica un pequeño texto con el enlace de dropbox. (para generar el enlace, en el documento arriba hay una cadenita que te lo genera)
+
+
+Listo! Ya habrías hecho una release.
 
 
 
