@@ -8,6 +8,8 @@ Una vez ya sabes cuándo va a salir la nueva versión, es decir, cuando se va a 
 # Nueva branch release
 Cada vez que vayamos a hacer una release, sea un hotfix o sea de una nuevo componente a integrar tendremos que crear en Kactus una nueva rama que se llame `release-1.20.5` (siendo los números la versión a la que corresponda esa rama.
 
+Ésta será la rama dónde se trabajarán los nuevos cambios a _relesear_
+
 Justo después, una vez creada, modifica el archivo readme.md que hay en la raiz de la carpeta de Kactus (con tu editor de código favorito) y simplemente tienes que cambiar en la `línea 17` el número de versión que hay, por el de tu nueva versión.
 
 # Release con Kactus
