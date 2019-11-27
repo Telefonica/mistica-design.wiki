@@ -35,7 +35,7 @@ En esta carpeta encontraremos los archivos de sketch con carpetas que se llaman 
 
 **PARA.**
 
-Quédate aquí, pero abre otra ventana del finder y te vas a Dropbox, haz una **copia** _(importante lo de copiar! nunca cortar)_ de los archivos actuales de la librería `Dropbox > Design Core > System > **Libraries**` y los pegas dentro de Old versions, creando una carpeta correspondiente a la versión. En dropbox no hacemos copia de absolutamente todas las versiones, sino de la versión más reciente de cada Minor version. Así tendremos un backup por versiones y no habrá peligro.
+Quédate aquí, pero abre otra ventana del finder y te vas a Dropbox, haz una **copia** _(importante lo de copiar! nunca cortar)_ de los archivos actuales de la librería `Dropbox > Design Core > System > Libraries` y los pegas dentro de Old versions, creando una carpeta correspondiente a la versión. En dropbox no hacemos copia de absolutamente todas las versiones, sino de la versión más reciente de cada Minor version. Así tendremos un backup por versiones y no habrá peligro.
 
 Una vez hecha la copia, volvemos a la otra ventana de Finder y copiamos los archivos de sketch de Kactus a su correspondiente ruta en dropbox. Nos preguntará si queremos reemplazar los archivos existentes, dile que SI. (haciendo la copia anterior no pasa nada)
 
@@ -45,7 +45,7 @@ Simplemente abre todas las librerías de dropbox (las que acabas de reemplazar) 
 
 ## 5. Mandar la release a los equipos externos
 
-Ahora falta hacer que a las diseñadores y diseñadores les llegue la nueva release. Para esto, en la ruta `Dropbox > Design Core > System > Libraries > **RSS**` encontrarás 1 archivo .xml por cada librería.
+Ahora falta hacer que a las diseñadores y diseñadores les llegue la nueva release. Para esto, en la ruta `Dropbox > Design Core > System > Libraries > RSS` encontrarás 1 archivo .xml por cada librería.
 
 Selecciona todos y ábrelo con tu editor de código favorito.
 
