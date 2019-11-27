@@ -20,7 +20,7 @@ Justo después, una vez creada, modifica el archivo readme.md que hay en la raiz
 ## 3. Hacer pull request
 Cuando ya está todo correcto, simplemente tendremos que hacer una pull request de la branch a relesear >a  master. Así la master será la de producción.
 
-Una pull request necesita de aprobación de @yayo
+Para hacer la pull request sitúate en la branch que quieres hacer pull request y luego `Branch > Create Pull Request` en Kactus. Esto te llevará a la web de Github y tendrás que asegurarte de que haces la pull request a la rama indicada. 
 
 Una vez hecha la pull request, ya podríamos exportar los archivos para pasarlos a Dropbox.
 
