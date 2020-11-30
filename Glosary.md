@@ -10,7 +10,7 @@ The union of one branch and another.
 **Master**  
 Main branch in the repository. In our case, production branch.
 
-**Repositorio**  
+**Repository**  
 The place where all the files are located.
 
 **Commit**  
