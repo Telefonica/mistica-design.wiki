@@ -6,7 +6,7 @@
    ![Clone Repo](https://i.imgur.com/iz45eLf.png)  
 
    You also clone the repo with this url  
-   `https://github.com/Telefonica/mistica-designs.git`  
+   `https://github.com/Telefonica/mistica-design.git`  
 3. Generate Sketch files
     + Click in **Regenerate Sketch File** in each files in Kactus
       ![Kactus Regenerate File](https://i.imgur.com/8WHdEmf.png)  
