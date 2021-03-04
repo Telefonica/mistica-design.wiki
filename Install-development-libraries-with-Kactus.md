@@ -1,6 +1,6 @@
 ## How to install sketch development libraries<a name="gettingStarted"></a>
 
-1. Download and install latest version of [Kactus](http://kactus.io) (you will need a license)
+1. Download and install latest version of [Kactus](http://kactus.io) (you will need a license to write)
 2. Clone repo in **Kactus**:  
    You can search mistica-design repo in the list
    ![Clone Repo](https://i.imgur.com/iz45eLf.png)  
