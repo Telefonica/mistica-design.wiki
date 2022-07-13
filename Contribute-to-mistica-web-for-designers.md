@@ -1,6 +1,6 @@
 Desde Mística creemos que los diseñadores deberíamos de ayudar a los equipos de desarrollo en aquellos detalles donde ellos no aporten valor, pequeños cambios visuales que podamos ayudar a los equipos siempre serán bienvenidos.
 
-⚠️ Los cambios en el repo deben de estar respaldados por las specs de los componentes y hablado con el equipo de Mística Design
+❗️ Los cambios en el repo deben de estar respaldados por las specs de los componentes y hablado con el equipo de Mística Design
 
 Esto es un guía con todo detalle de lo que debe hacer un diseñador con conocimiento básico en la parte dev para contribuir en Mística.
 ## Instalar editor de texto
