@@ -6,15 +6,15 @@ Te recomendamos que instales VSCode, pero eres libre de usar el que más te gust
 [⬇️Descarga VSCode](https://code.visualstudio.com/download)
 
 ## Instalar
-[nodejs](https://nodejs.org/en/download/)
+[⬇️Descarga nodejs](https://nodejs.org/en/download/)
 
 ## Instalar yarn
-1. Abre el terminal
+1. Abre el Terminal desde `Applications → Utilities → Terminal`
 2. Copia y pega esto en el terminal → `npm install --global yarn`
 
-## Instala Github Desktop 
+## Instala GitHub Desktop 
 Si quieres una interfaz friendly con la que moverte a través de las ramas, commitear y esas cosas instalate este programa.
-[⬇️ Descarga Github Desktop](https://desktop.github.com/)
+[⬇️ Descarga GitHub Desktop](https://desktop.github.com/)
 
 ## Clona el repo de mistica-web
 Cuando tengas instalado los tres puntos anteriores... 
@@ -27,4 +27,23 @@ Cuando tengas instalado los tres puntos anteriores...
 ## Instalar dependencias
 Instalar dependecias significa que cuando tu clonas un repositorio como mistica-web, en realidad hay mucho más código que el que existe en el repositorio de mistica-web, solo que ese código es externo y se le llama dependencias. Esto son extensiones de código que hace que las cosas sean más fáciles desde el lado tech, pero son paquetes que no viven dentro del repositorio de mistica-web.
 
-Para instalar estas dependencias
+Para instalar estas dependencias:
+1. En GitHub Desktop dale a `Open in Visual Studio Code`
+![image](https://user-images.githubusercontent.com/6722153/178792351-cc9ab7e8-6144-478f-b89a-3c66beaf076c.png)
+
+Si no aparece esto, ve a Preferencias de GitHub Desktop y en Integrations cambia el external editor a Virtual Studio Code
+![image](https://user-images.githubusercontent.com/6722153/178792466-94e25453-5dce-4bb6-9c59-f10e4acca8fd.png)
+
+
+2. En VSCode dale a `CMD + SHIFT + P` y escribe "Terminal" y aparecerá en la lista algo como "Terminal: Create New Terminal"
+3. Ya debe aparacer debajo de tu ventana de VSCODE una ventana de Terminal.
+4. En esa ventana escribe `yarn`
+5. Ya está, ya tendrías todo lo necesario para hacer commits y PRs al repo.
+
+## Hacer una PR limpia, sin fallos.
+En mistica-web hay una serie de controles de calidad para identificar qué está pasando cuando cambias cualquier cosa en el código, de esta manera nos evitamos futuros sustos. Esto sirve por si cambias el borde de una card, saber dónde han sido aquellos sitios que ha afectado ese cambio.
+
+Para pasar estos test de calidad, lo primero que tendrás que hacer es instalar [⬇️ Docker](https://docs.docker.com/get-docker/). Una vez instalado Docker, lo abres y ya no necesitas tocar nada más en Docker.
+
+Volvemos a la ventana del terminal de tu VSCode y escribe `yarn test-acceptance`
+Esto lo que hará será ir una a uno revisando donde hay diferencias con respecto a lo anterior.
