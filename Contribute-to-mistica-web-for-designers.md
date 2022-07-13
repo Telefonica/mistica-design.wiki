@@ -2,7 +2,7 @@ Desde Mística creemos que los diseñadores deberíamos de ayudar a los equipos 
 
 Esto es un guía con todo detalle de lo que debe hacer un diseñador con conocimiento básico en la parte dev para contribuir en Mística.
 ## Instalar editor de texto
-Te recomendamos que instales VSCode, pero eres libre de usar el que más te guste.
+Te recomendamos que instales VSCode, pero eres libre de usar el que más te guste.  
 [⬇️Descarga VSCode](https://code.visualstudio.com/download)
 
 ## Instalar
