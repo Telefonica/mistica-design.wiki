@@ -9,5 +9,6 @@ Esto es un guía con todo detalle de lo que debe hacer un diseñador con conocim
 1. Abre el terminal
 2. Copia y pega esto en el terminal → `npm install --global yarn`
 
-## Instala Github Desktop (si quieres una interfaz friendly)
+## Instala Github Desktop 
+Si quieres una interfaz friendly con la que moverte a través de las ramas, commitear y esas cosas instalate este programa.
 [⬇️ Descarga Github Desktop](https://desktop.github.com/)
