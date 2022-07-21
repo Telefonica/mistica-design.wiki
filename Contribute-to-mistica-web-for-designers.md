@@ -11,12 +11,40 @@ Te recomendamos que instales VSCode, pero eres libre de usar el que más te gust
 [⬇️Descarga nodejs](https://nodejs.org/en/download/)
 
 ## Instalar yarn
-1. Abre el Terminal desde `Applications → Utilities → Terminal`
-2. Copia y pega esto en el terminal → `npm install --global yarn`
+1. Abre el Terminal desde `Applications → Utilities → Terminal` o desde spotlight `⌘ + espacio`, escribe terminal y dale a intro.
+2. Copia y pega esto en el terminal → 
+ 
+```
+npm install --global yarn
+```
 
-## Instala GitHub Desktop 
+❗️ Al instalar elementos de manera global en el equipo, algunas veces salta un problema de permisos en el que verás que en el error te indica `EACES`; para resolver este tipo de problemas debes incluir `sudo` delante. Al hacer esto se te requerirá una contraseña, es la contraseña de tu usuario en el equipo.
+
+Ejemplo:
+
+```
+sudo npm install --global yarn
+```
+
+
+## Instalar Git
+Para poder instalar git primero tienes que contar con homebew en tu equipo:
+
+1. En el terminal pega → 
+
+```
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+```
+2. Una vez instalado pega → 
+
+```
+brew install git
+```
+
+## Instalar GitHub Desktop 
 Si quieres una interfaz friendly con la que moverte a través de las ramas, commitear y esas cosas instalate este programa.
 [⬇️ Descarga GitHub Desktop](https://desktop.github.com/)
+
 
 ## Clona el repo de mistica-web
 Cuando tengas instalado los tres puntos anteriores... 
@@ -25,6 +53,9 @@ Cuando tengas instalado los tres puntos anteriores...
 3. Busca `mistica-web`
 4. Selecciona en qué sitio de tu ordenador quieres clonarlo
 5. Dale a `Clone` (esto puede tardar algunos minutos)
+
+
+Para clonar los repositorios
 
 ## Instalar dependencias
 Instalar dependecias significa que cuando tu clonas un repositorio como mistica-web, en realidad hay mucho más código que el que existe en el repositorio de mistica-web, solo que ese código es externo y se le llama dependencias. Esto son extensiones de código que hace que las cosas sean más fáciles desde el lado tech, pero son paquetes que no viven dentro del repositorio de mistica-web.
