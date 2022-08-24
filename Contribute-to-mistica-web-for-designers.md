@@ -79,4 +79,8 @@ En mistica-web hay una serie de controles de calidad para identificar qué está
 Para pasar estos test de calidad, lo primero que tendrás que hacer es instalar [⬇️ Docker](https://docs.docker.com/get-docker/). Una vez instalado Docker, lo abres y ya no necesitas tocar nada más en Docker.
 
 Volvemos a la ventana del terminal de tu VSCode y escribe `yarn test-acceptance`
-Esto lo que hará será ir una a uno revisando donde hay diferencias con respecto a lo anterior.
+Esto lo que hará será ir una a uno revisando qué diferencias hay con respecto a lo anterior.
+
+Una vez termine el proceso (suele tardar) te saldrán aquellas screenshots que han dado fallos por existir diferencias entre lo nuevo y lo anterior (normalmente es lo que ocurrirá), para solucionar esto tienes que ejecutar el siguiente comando:
+
+`yarn test-acceptance -u XXXXXXX-screenshot-test` siendo esas "XXXXXX" el nombre del error que te haya dado anteriormente. 
