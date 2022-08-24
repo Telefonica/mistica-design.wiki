@@ -16,5 +16,5 @@ Puedes decidir tener propiedades diferentes por tipología de pantalla.
 De esta manera puedo decir que en tamaños desktop exista un espacio de 32 y en el resto de 16.
 También puedo mostrar un texto (o cualquier cosa) diferente según el tamaño de pantalla.
 
-[Ejemplo →](https://mistica-web.vercel.app/playroom/preview/#?code=N4Igxg9gJgpiBcJgHoBUACAIjAdgFwCcJ1Z0BXHdABwEMooBLHAc3VWQF8AdHAHgCEIAD2p1GLALzAGAZ2wyA1nghUA8gX4NmzGAXQB+dABYADOnjoAjADYOAPh7p0vAAoAbGmBgALCG9h6yA58yIJCwTwoGADKEABGBDDklJAAtlQQOLh4SWBkNG4AjmQMujRsnJGy8koq6praugbOACowQngAzHY1ylS8yG0d3eat7V12ALLxDG4wA0MT3DggADQgeN4wqXCI0wBusng0BCAcQA)
+[Ejemplo →](https://mistica-web.vercel.app/playroom#?code=N4Igxg9gJgpiBcJgHoBUACAIjAdgFwCcJ1Z0BXHdABwEMooBLHAc3VWQF8AdHAHgCEIAD2p1GLALzAGAZ2wyA1nghUA8gX4NmzGAXQB%2BdABYADOnjoAjADYOAPh7p0vAAoAbGmBgALCG9h6yA58yIJCwTwoGADKEABGBDDklJAAtlQQOLh4SWBkNG4AjmQMujRsnJGy8koq6praugbOACowQngAzHY1ylS8yG0d3eat7V12ALLxDG4wA0MT3Dg8IAA0IHjeMKkwMggA2iDTAG6yeDQEIAC6GwDuDFBb%2B-AHndYma5YmAExG1xwgA)
 
