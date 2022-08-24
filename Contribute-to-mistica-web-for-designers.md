@@ -91,4 +91,7 @@ P.E: `yarn test-acceptance -u carousel-screenshot-test`
 
 ---
 
-Si a la hora de crear la PR la action te da error, otro comando que puede que te faltó por hacer es `yarn build` o `yarn test -u`
+Si a la hora de crear la PR la action te da error, otro comando que puede que te faltó por hacer es:
+`yarn build`
+o
+`yarn test -u`
