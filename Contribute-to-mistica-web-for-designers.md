@@ -83,4 +83,8 @@ Esto lo que hará será ir una a uno revisando qué diferencias hay con respecto
 
 Una vez termine el proceso (suele tardar) te saldrán aquellas screenshots que han dado fallos por existir diferencias entre lo nuevo y lo anterior (normalmente es lo que ocurrirá), para solucionar esto tienes que ejecutar el siguiente comando:
 
-`yarn test-acceptance -u XXXXXXX-screenshot-test` siendo esas "XXXXXX" el nombre del error que te haya dado anteriormente. 
+`yarn test-acceptance -u XXXXXXX-screenshot-test`
+
+Siendo esas "XXXXXX" el nombre del error que te haya dado anteriormente.
+
+P.E: `yarn test-acceptance -u carousel-screenshot-test`
