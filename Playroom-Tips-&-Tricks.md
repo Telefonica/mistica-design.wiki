@@ -3,7 +3,10 @@
 - Box, Stack & Inline
 
 **Lógicas**
-- Screen size
+- Show info according to screen size
+- Show info according to brand
+- Show info according to light & dark mode
+
 
 # Lógicas
 ## Screen size
@@ -17,4 +20,11 @@ De esta manera puedo decir que en tamaños desktop exista un espacio de 32 y en 
 También puedo mostrar un texto (o cualquier cosa) diferente según el tamaño de pantalla.
 
 [Ejemplo →](https://mistica-web.vercel.app/playroom#?code=N4Igxg9gJgpiBcJgHoBUACAIjAdgFwCcJ1Z0BXHdABwEMooBLHAc3VWQF8AdHAHgCEIAD2p1GLALzAGAZ2wyA1nghUA8gX4NmzGAXQB%2BdABYADOnjoAjADYOAPh7p0vAAoAbGmBgALCG9h6yA58yIJCwTwoGADKEABGBDDklJAAtlQQOLh4SWBkNG4AjmQMujRsnJGy8koq6praugbOACowQngAzHY1ylS8yG0d3eat7V12ALLxDG4wA0MT3Dg8IAA0IHjeMKkwMggA2iDTAG6yeDQEIAC6GwDuDFBb%2B-AHndYma5YmAExG1xwgA)
+
+## Brand
+Puedes mostrar decisiones según la marca a la que esté aplicando.
+
+Por ejemplo, puedo hacer que un tipo de ilustración diferente se muestre según la marca a la que aplique.
+
+[Ejemplo → ](https://mistica-web.vercel.app/playroom/preview/#?code=N4Igxg9gJgpiBcIA8AhCAPABABwIZSgEsA7AcwF5gBGANgF8A+AHWM0yQGUAXXMAa0wBnPGBiVajFmzace-ISLHAALJNbSZAFRjouAJgaaAFjAC2MTMVzn4mYFxPmAdIL4kActZh0kAem26BlIa7AH6DACSgpgOhNEOZhYAshAAbnE8AE4A-HYJzq4eXj7+OuHBMr7cvHzM6jIRprikMBXSAO6EUA7kTCBUAAwDAKR9bWy4wjBgXABKuFyEEL39NPAAnGP10oKZYJTj0vkwLm7EnuaY5NeYfSnpgllbISG5fUZcXNiC8L6+AK7YAA2EHwTk6bnMRFwTggmVIvghhGwMGhvkgplMEGIgl8Dn+pgARr4AKyksn3DK4TIAfTiEC4AE8UTS9AM2S5Ugi9GzsOgALSUx7UumCBnMmCs9kDTmkJzYMjPF7SWzvT7fX6+Iy4IGEmCZKCEyaLbFODG+QSELgwXGwABmuH+QK4vjthCBNotTI9uKhhAJvmw-0JQMIYF8bKoAHZ+QMo74AGqEVIQfnaD127Fh3D8lCZXAAL3d-IAMhBSBB5WRslaIHxyIR0OtUgnMu4AMxKjR0Nq+OqVar8Op+NDoOogAA0IGOCBAQqyIDoQA)
 
