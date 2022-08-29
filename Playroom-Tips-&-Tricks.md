@@ -3,9 +3,9 @@
 - Box, Stack & Inline
 
 **Lógicas**
-- Show info according to screen size
-- Show info according to brand
-- Show info according to light & dark mode
+- Según el tamaño de pantalla
+- Según la marca
+- Según el tema (light & dark mode)
 
 
 # Lógicas
