@@ -1,3 +1,4 @@
+# Índice
 **Básicos**
 - Elementos de un componente
 - Box, Stack & Inline
@@ -6,6 +7,20 @@
 - Según el tamaño de pantalla
 - Según la marca
 - Según el tema (light & dark mode)
+
+---
+# Básicos
+## Box, Stack & Inline
+Estos son los tres componentes fundamentales que tienes que conocer para distribuir elementos con Mística.
+
+**Box**
+Como su nombre indica, hace de caja. Podrás añadir espacio alrededor de todo lo que metas dentro.
+
+**Stack**
+Apila elementos verticalmente y le puedes dar el espacio que necesites (el autolayout con la flechita hacia abajo de Figma sería el ejemplo perfecto).
+
+**Inline**
+Igual que el `stack`, apila elementos pero horizontalmente.
 
 
 # Lógicas
