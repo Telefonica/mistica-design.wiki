@@ -21,7 +21,7 @@ Como su nombre indica, hace de caja. Podrás añadir espacio alrededor de todo l
 ### Stack
 Apila elementos verticalmente y le puedes dar el espacio que necesites (el autolayout con la flechita hacia abajo de Figma sería el ejemplo perfecto).
 
-[Ejemplo de Stack →](https://cutt.ly/uX6jg65)
+[Ejemplo de Stack →](https://mistica-web.vercel.app/playroom#?code=N4Igxg9gJgpiBcJgHoBUACAjAOnQUQBt0AeABQIEMwYALCA2AJ3WQD50YBndAVwDt0kALYAHCHxh8ALjHQiKjCnMY8YAIwrdUyAL4AdPigwAmXKRXqlSsBSFqAlgvQEI3TADZ0sdJ3nUvMEScUlQA1nIKSpIyfEzoAI48AJfoEGA8jIyy2vp8xADKIWDhvlQwALzAHjqsBugk5GV0DDDMbHUNlNTNce15yIVhtXwgADQgUjQwQlwIANogAEKUPGMgALIQAG72wQprAPLGawAqgTAAZuL2NmsAavZbECAAuuMA7vZQk5zzAMzuAAMLx0QA)
 
 ### Inline
 Igual que el `stack`, apila elementos pero horizontalmente.
