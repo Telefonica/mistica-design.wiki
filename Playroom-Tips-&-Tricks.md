@@ -6,6 +6,8 @@
 **Básicos**
 - ~Elementos de un componente~
 - Box, Stack & Inline
+- ~Composiciones de página con Box, Stack & Inline~
+- ~Responsive layout~
 
 **Lógicas**
 - Según el tamaño de pantalla
