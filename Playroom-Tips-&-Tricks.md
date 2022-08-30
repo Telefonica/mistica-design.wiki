@@ -16,7 +16,7 @@ Estos son los tres componentes fundamentales que tienes que conocer para distrib
 ### Box
 Como su nombre indica, hace de caja. Podrás añadir espacio alrededor de todo lo que metas dentro.
 
-[Ejemplo →](https://ibit.ly/Zmoz)
+[Ejemplo de Box →](https://ibit.ly/Zmoz)
 
 ### Stack
 Apila elementos verticalmente y le puedes dar el espacio que necesites (el autolayout con la flechita hacia abajo de Figma sería el ejemplo perfecto).
@@ -36,12 +36,12 @@ Puedes decidir tener propiedades diferentes por tipología de pantalla.
 De esta manera puedo decir que en tamaños desktop exista un espacio de 32 y en el resto de 16.
 También puedo mostrar un texto (o cualquier cosa) diferente según el tamaño de pantalla.
 
-[Ejemplo →](https://ibit.ly/_6o6)
+[Ejemplo por screen size →](https://ibit.ly/_6o6)
 
 ## Brand
 Puedes mostrar decisiones según la marca a la que esté aplicando.
 
 Por ejemplo, puedo hacer que un tipo de ilustración diferente se muestre según la marca a la que aplique.
 
-[Ejemplo → ](https://ibit.ly/WdMQ)
+[Ejemplo por marca → ](https://ibit.ly/WdMQ)
 
