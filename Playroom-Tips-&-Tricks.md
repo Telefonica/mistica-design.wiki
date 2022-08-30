@@ -1,3 +1,7 @@
+[Ir a Playroom →](https://mistica-web.vercel.app/playroom)
+
+---
+
 # Índice
 **Básicos**
 - Elementos de un componente
