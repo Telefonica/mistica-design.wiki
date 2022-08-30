@@ -4,7 +4,7 @@
 
 # Índice
 **Básicos**
-- Elementos de un componente
+- ~Elementos de un componente~
 - Box, Stack & Inline
 
 **Lógicas**
