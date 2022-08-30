@@ -28,7 +28,7 @@ Igual que el `stack`, apila elementos pero horizontalmente.
 
 [Ejemplo de Inline →](https://cutt.ly/zX6jp0p)
 
-[Ejemplo de Inline con otro tipo de espaciado →](https://cutt.ly/WX6jHcc)
+[Ejemplo de Inline con otro tipo de espaciado →](https://mistica-web.vercel.app/playroom#?code=N4Igxg9gJgpiBcJgHoBUACAjAOnQUQBt0AeABQIEMwYALCA2AJ3WQD50YBndAVwDt0kALYAHCHxh8ALjHQiKjCnMY8YAIwrdUyAL4AdPigwAmXKRXqlSsBSFqAlgvQEI3TADZ0sdJ3nUvMET2fATBsvKKHNKSTOgAjjwAl%2BgQYDyMjLLa%2BnzEAJIhYT5%2BMAC8wB46rAboJORUtPSxbDV1lNR0DDDMLbnIBaES1XwGRugAzLgAgkGFEs7hqrDcsGD2zAmynOEKsi7cgTBCklKuguLoeiC%2BDQC0ajBSAO4wklcBzkqc9gDmPPYnWRCCgSSIACkC51E4kBAQe6BkoN4AhBYDo6AAZvYAFYQACU6GyBnycy2JVKVwez1eIxAw1qZHajS6zCe9igUho5UwAAYeToWPS2g1OrE2RyuRU%2BQLesR%2BqThiTBmSGhSQAoIPwoFchYyRU1uuhxZzudLBa09R0Daz2SapfzzX0BmFFc75jdqGqYAA3SQEACeOot9StLKNtslvIdvQZIeZYojpujivlyuGIAANCBOUcuAgANogACyEG99k4UgUIAAulnjTROAXxu4edWdEA)
 
 # Lógicas
 ## Screen size
