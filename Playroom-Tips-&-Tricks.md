@@ -27,6 +27,7 @@ Apila elementos verticalmente y le puedes dar el espacio que necesites (el autol
 Igual que el `stack`, apila elementos pero horizontalmente.
 
 [Ejemplo de Inline →](https://cutt.ly/zX6jp0p)
+
 [Ejemplo de Inline con otro tipo de espaciado →](https://cutt.ly/WX6jHcc)
 
 # Lógicas
