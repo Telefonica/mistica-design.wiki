@@ -12,7 +12,7 @@
 **Lógicas**
 - Según el tamaño de pantalla
 - Según la marca
-- Según el tema (light & dark mode)
+- ~Según el tema (light & dark mode)~
 
 ---
 # Básicos
