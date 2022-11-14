@@ -1,6 +1,6 @@
 Si quieres que te aparezcan errores de formato y de reglas no permitidas en los archivos .json de los tokens tienes que configurar VScode de la siguiente manera.
 
-1. Abre las settings
+1. Abre las settings `cmd + ,`
 2. Busca `Json` en la barra de búsqueda
 3. En los resultados, busca `JSON: Schemas`
 4. Dale a Edit in settings.json
