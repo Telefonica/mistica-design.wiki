@@ -9,6 +9,7 @@ Si quieres que te aparezcan errores de formato y de reglas no permitidas en los 
 4. Dale a Edit in settings.json
 5. Añade lo siguiente al archivo de settings
 ```
+{
 "json.schemas": [
     {
       "fileMatch": [
@@ -24,6 +25,7 @@ Si quieres que te aparezcan errores de formato y de reglas no permitidas en los 
       "url": "./tokens/schema/skin-schema.json"
     },
   ]
+}
 ```
 
 
