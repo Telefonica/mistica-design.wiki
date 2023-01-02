@@ -16,7 +16,7 @@ De todas formas, repasaremos conceptos básicos intentando no caer en explicacio
 
 # Índice
 **Introducción**
-- [¿Qué es Playroom?](##-¿qué-es-playroom?)
+- [¿Qué es Playroom?](#qué-es-playroom)
 - Playroom defaults
 - Preview & preview tools
 
