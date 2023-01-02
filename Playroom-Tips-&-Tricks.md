@@ -1,9 +1,22 @@
-[Ir a Playroom →](https://mistica-web.vercel.app/playroom)
+
+
+# Antes de empezar
+
+Es importante contar con unas nociones básicas de HTML, CSS y Javascript para entender los conceptos explicados en esta guía. Tanto si no tienes ningún conocimiento como si partes de nociones básicas recomendamos una lectura previa de los cursos:
+
+* [Learn HTML, Web.dev](https://web.dev/learn/html/)
+* [Learn CSS, Web.dev](https://web.dev/learn/css/) 
+* [Introduction to JavaScript, Codeacademy](https://www.codecademy.com/learn/introduction-to-javascript)
+
+Su contenido es completamente gratuito y te proveerá de una buena base sobre la que se apoyan todos los conceptos que veremos a continuación. 
+
+De todas formas, repasaremos conceptos básicos intentando no caer en explicaciones extensas que otros recursos ya proveen para ayudarte a usar playroom en el menor tiempo posible contando con las herramientas necesarias para prototipar cualquier interfaz que necesites.
 
 ---
 
 # Índice
 **Básicos**
+- ¿Qué es Playroom?
 - ~Elementos de un componente~
 - Box, Stack & Inline
 - ~Composiciones de página con Box, Stack & Inline~
@@ -16,6 +29,90 @@
 
 ---
 # Básicos
+
+## ¿Qué es Playroom?
+
+Playroom es un entorno de código orientado al diseño que permite la creación de mockups y prototipos de una manera sencilla y rápida integrando la librería de componentes de Mística.
+
+[Ir a Playroom →](https://mistica-web.vercel.app/playroom)
+
+Utilizamos esta herramienta para testear, construir y compartir diseños aplicados en el medio final.
+
+## Elementos de un componente
+
+### Etiqueta
+
+Una etiqueta se usa para crear un elemento. Para diferenciar las etiquetas propias de HTML las etiquetas en React siempre comienzan con letra mayúscula.
+
+Ejemplo de una etiqueta HTML:
+```
+<p>Esta es la etiqueta usada para crear un párrafo</p>
+```
+
+Ejemplo de una etiqueta en JSX <sup>1</sup>:
+
+```
+<Text>Este es un componente custom de texto</Text>
+```
+
+<sup>1</sup>: JSX es la sintaxis en la que se escribe React.
+
+Cuando un elemento tiene otros elementos hijo se utilizan etiquetas de apertura y cierre, la mayor diferencia entre las mismas es que la etiqueta de cierre contiene una barra inclinada tras el paréntesis angular (`</p>`). Hay casos en los que el elemento no puede tener elementos hijo y la etiqueta no precisa por tanto ser cerrada.
+
+Un ejemplo:
+
+```
+<img>
+```
+
+La etiqueta utilizada para definir elementos de imagen no precisa de etiqueta de cierre ya que toda la información necesaria para renderizar la imagen se le provee a través de atributos HTML. Un ejemplo de atributo sería la fuente de donde el elemento debe extraer la información de la imagen.
+
+```
+<img src="la fuente de la imagen">
+```
+
+### Props
+
+Las `props` son aquellos parámetros que definen cómo se va a renderizar el componente. Las props siempre se escriben el el mismo formato:
+
+```
+nombre de la prop = { valor de la prop }
+```
+
+Pueden ser de varios tipos en función de su objetivo. Para entender esto en profundidad debemos conocer cuáles son los tipos de variables que existe en JavaScript. En ocasiones sólo un tipo de variable puede utilizarse como valor para la prop de un componente, veamos cada tipo con un ejemplo:
+
+**String o variable de texto**
+
+```
+<SnapCard title="título de la card"/>
+```
+
+En nuestro componente `SnapCard` tenemos una `prop` llamada `title` a la que le queremos asignar un valor. En este caso estamos utilizando un `string` (o una variable de texto) para asignar un valor de texto a nuestra propiedad. Esta variable almacena una cadena de caracteres de texto.
+
+* Un string siempre tiene que ir entre comillas (es válido tanto usar comillas dobles como simples)
+* Cuando se utiliza un string como valor de una prop puede prescindirse de las llaves de apertura y cierre (`{}`)
+
+
+**Number o variable de tipo numérico**
+
+```
+<Stack space={16}></Stack>
+```
+
+En nuestro componente stack la prop `prop` llamada `space` sirve para espaciar sus elementos hijo en el eje vertical, el valor de esta propiedad es numérico y siempre se escribe entre llaves.
+
+**Boolean o variable de tipo booleano**
+
+```
+<Boxed isInverse={true}></Boxed>
+```
+
+Las variables booleanas indican si algo es verdadero o falso. En el ejemplo superior vemos como la prop `isInverse` tiene como valor `true`, lo que hace que se renderize como un elemento inverse.
+
+* Si en un prop cuyo valor es de tipo booleano omitimos el valor, se colocará como verdadera por defecto
+* Un buen indicativo de que una prop espera un valor booleano es cómo se compone su nombre (`isInverse`, `isLoading`) aunque no aplica en todos los casos.
+
+
 ## Box, Stack & Inline
 Estos son los tres componentes fundamentales que tienes que conocer para distribuir elementos con Mística.
 
