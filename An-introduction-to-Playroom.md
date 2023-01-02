@@ -15,10 +15,14 @@ De todas formas, repasaremos conceptos básicos intentando no caer en explicacio
 ---
 
 # Índice
-**Básicos**
+**Introducción**
 - ¿Qué es Playroom?
 - Component snippets, themes y screen widths
+- Preview & preview tools
+
+**Básicos**
 - Elementos de un componente
+- ~Estilos~
 
 **Construyendo layout**
 - Box, Stack & Inline
@@ -37,7 +41,7 @@ De todas formas, repasaremos conceptos básicos intentando no caer en explicacio
 -  ~Crear nuevos componentes~
 
 ---
-# Básicos
+# Introducción
 
 ## ¿Qué es Playroom?
 
@@ -63,6 +67,9 @@ Estos snippets además pueden ayudarte a comprender cómo se utiliza cada uno de
 ### Themes & screen widths
 
 Activando varios temas o varios tamaños de pantalla, puedes verlos en simultaneo así como definir desde la opción compartir, con qué tema quieres que se genere la URL.
+
+# Básicos
+
 
 ## Elementos de un componente
 
@@ -199,6 +206,8 @@ Por ejemplo, puedo hacer que un tipo de ilustración diferente se muestre según
 
 [Ejemplo por marca → ](https://ibit.ly/WdMQ)
 
+
+# Avanzado
 
 ## Estado
 
