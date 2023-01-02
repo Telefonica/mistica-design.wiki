@@ -16,8 +16,8 @@ De todas formas, repasaremos conceptos básicos intentando no caer en explicacio
 
 # Índice
 **Introducción**
-- ¿Qué es Playroom?
-- Component snippets, themes y screen widths
+- [¿Qué es Playroom?](##-¿qué-es-playroom?)
+- Playroom defaults
 - Preview & preview tools
 
 **Básicos**
@@ -51,7 +51,7 @@ Playroom es un entorno de código orientado al diseño que permite la creación 
 
 Utilizamos esta herramienta para testear, construir y compartir diseños aplicados en el medio final.
 
-## Component snippets, themes y screen widths
+## Playroom defaults
 
 El Playroom de Mística viene con una serie de funcionalidades predefinidas a las que se puede acceder a través de su menú.
 
