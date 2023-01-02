@@ -117,7 +117,7 @@ nombre de la prop = { valor de la prop }
 
 Pueden ser de varios tipos en función de su objetivo. Para entender esto en profundidad debemos conocer cuáles son los tipos de variables que existe en JavaScript. En ocasiones sólo un tipo de variable puede utilizarse como valor para la prop de un componente, veamos cada tipo con un ejemplo:
 
-**String o variable de texto**
+#### String o variable de texto
 
 ```
 <SnapCard title="título de la card"/>
@@ -132,7 +132,7 @@ En nuestro componente `SnapCard` tenemos una `prop` llamada `title` a la que le 
 * Cuando se utiliza un string como valor de una prop puede prescindirse de las llaves de apertura y cierre (`{}`)
 
 
-**Number o variable de tipo numérico**
+#### Number o variable de tipo numérico
 
 ```
 <Stack space={16}></Stack>
@@ -143,7 +143,7 @@ En nuestro componente `SnapCard` tenemos una `prop` llamada `title` a la que le 
 
 En nuestro componente stack la prop `prop` llamada `space` sirve para espaciar sus elementos hijo en el eje vertical, el valor de esta propiedad es numérico y siempre se escribe entre llaves.
 
-**Boolean o variable de tipo booleano**
+#### Boolean o variable de tipo booleano
 
 ```
 <Boxed isInverse={true}></Boxed>
@@ -157,7 +157,7 @@ Las variables booleanas indican si algo es verdadero o falso. En el ejemplo supe
 * Si en un prop cuyo valor es de tipo booleano omitimos el valor, se colocará como verdadera por defecto
 * Un buen indicativo de que una prop espera un valor booleano es cómo se compone su nombre (`isInverse`, `isLoading`) aunque no aplica en todos los casos.
 
-**Otros tipo de variable**
+#### Otros tipo de variable
 
 Además de las anteriormente mencionadas existen las variables de tipo lista y objeto. Incluiremos este tipo de variables más adelante en los conceptos avanzados de la guía ya que para la mayoría de casos no necesitaremos utilizarlas.
 
