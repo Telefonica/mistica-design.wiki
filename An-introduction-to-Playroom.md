@@ -47,7 +47,13 @@ Playroom es un entorno de código orientado al diseño que permite la creación 
 
 Utilizamos esta herramienta para testear, construir y compartir diseños aplicados en el medio final.
 
+## Utilizando componentes de Mística
 
+![useMistica](https://user-images.githubusercontent.com/44420072/210259841-31ac8271-1f4a-49c7-b230-0a441b38c7eb.gif)
+
+Desde el panel de Playroom puedes buscar y seleccionar snippets ya preparados de una gran mayoría de los componentes de Mística lo que te ahorrará mucho tiempo de prototipado.
+
+Estos snippets además pueden ayudarte a comprender cómo se utiliza cada uno de nuestros componentes.
 
 ## Elementos de un componente
 
