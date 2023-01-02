@@ -17,12 +17,13 @@ De todas formas, repasaremos conceptos básicos intentando no caer en explicacio
 # Índice
 **Introducción**
 - [¿Qué es Playroom?](#qué-es-playroom)
-- Playroom defaults
-- Preview & preview tools
+- [Playroom defaults](#playroom-defaults)
+- [Preview & preview tools](#preview-&-preview-tools)
 
 **Básicos**
 - Elementos de un componente
 - ~Estilos~
+
 
 **Construyendo layout**
 - Box, Stack & Inline
@@ -66,7 +67,24 @@ Estos snippets además pueden ayudarte a comprender cómo se utiliza cada uno de
 
 ### Themes & screen widths
 
-Activando varios temas o varios tamaños de pantalla, puedes verlos en simultaneo así como definir desde la opción compartir, con qué tema quieres que se genere la URL.
+Activando varios temas o varios tamaños de pantalla, puedes verlos en simultáneo.
+
+## Preview & preview tools
+
+Playroom permite la previsualización del código en cualquiera de los temas predefinidos. 
+
+![preview](https://user-images.githubusercontent.com/44420072/210265026-dd99ef30-9035-484e-b857-a8f54d5e6b3d.gif)
+
+Además, puedes añadir una barra en la parte superior que permite el cambio de marca desde la preview así como el cambio de modo entre light y dark.
+
+Añade al inicio de tu playroom lo siguiente:
+
+```
+<PreviewTools/>
+```
+
+Preview tools ofrece diferentes configuraciones de customización como `floating` que oculta el menu dentro de una rueda de configuración o
+`showPlatformSelector` que muestra un selector de plataforma.
 
 # Básicos
 
