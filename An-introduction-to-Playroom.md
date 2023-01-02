@@ -17,7 +17,10 @@ De todas formas, repasaremos conceptos básicos intentando no caer en explicacio
 # Índice
 **Básicos**
 - ¿Qué es Playroom?
-- ~Elementos de un componente~
+- Utilizando componentes de Mística
+- Elementos de un componente
+
+**Construyendo layout**
 - Box, Stack & Inline
 - ~Composiciones de página con Box, Stack & Inline~
 - ~Responsive layout~
@@ -26,6 +29,12 @@ De todas formas, repasaremos conceptos básicos intentando no caer en explicacio
 - Según el tamaño de pantalla
 - Según la marca
 - ~Según el tema (light & dark mode)~
+
+**Avanzado**
+-  Estado
+-  ~Funciones~
+-  ~Operadores~
+-  ~Crear nuevos componentes~
 
 ---
 # Básicos
@@ -38,11 +47,16 @@ Playroom es un entorno de código orientado al diseño que permite la creación 
 
 Utilizamos esta herramienta para testear, construir y compartir diseños aplicados en el medio final.
 
+
+
 ## Elementos de un componente
 
 ### Etiqueta
 
 Una etiqueta se usa para crear un elemento. Para diferenciar las etiquetas propias de HTML las etiquetas en React siempre comienzan con letra mayúscula.
+
+![etiquetas](https://user-images.githubusercontent.com/44420072/210240149-65c85264-db03-43aa-baeb-7bfe421c0700.gif)
+
 
 Ejemplo de una etiqueta HTML:
 ```
@@ -87,6 +101,9 @@ Pueden ser de varios tipos en función de su objetivo. Para entender esto en pro
 <SnapCard title="título de la card"/>
 ```
 
+![props_string](https://user-images.githubusercontent.com/44420072/210240643-a4d1cd4e-46fd-4693-a638-6d37ca262839.gif)
+
+
 En nuestro componente `SnapCard` tenemos una `prop` llamada `title` a la que le queremos asignar un valor. En este caso estamos utilizando un `string` (o una variable de texto) para asignar un valor de texto a nuestra propiedad. Esta variable almacena una cadena de caracteres de texto.
 
 * Un string siempre tiene que ir entre comillas (es válido tanto usar comillas dobles como simples)
@@ -99,6 +116,9 @@ En nuestro componente `SnapCard` tenemos una `prop` llamada `title` a la que le 
 <Stack space={16}></Stack>
 ```
 
+![props_number](https://user-images.githubusercontent.com/44420072/210241221-baeceae3-303e-4f60-bea7-8418a35b8c2e.gif)
+
+
 En nuestro componente stack la prop `prop` llamada `space` sirve para espaciar sus elementos hijo en el eje vertical, el valor de esta propiedad es numérico y siempre se escribe entre llaves.
 
 **Boolean o variable de tipo booleano**
@@ -107,11 +127,22 @@ En nuestro componente stack la prop `prop` llamada `space` sirve para espaciar s
 <Boxed isInverse={true}></Boxed>
 ```
 
+![props_boolean](https://user-images.githubusercontent.com/44420072/210241860-df7c1088-44c7-4e05-bf46-8405510ddaf4.gif)
+
+
 Las variables booleanas indican si algo es verdadero o falso. En el ejemplo superior vemos como la prop `isInverse` tiene como valor `true`, lo que hace que se renderize como un elemento inverse.
 
 * Si en un prop cuyo valor es de tipo booleano omitimos el valor, se colocará como verdadera por defecto
 * Un buen indicativo de que una prop espera un valor booleano es cómo se compone su nombre (`isInverse`, `isLoading`) aunque no aplica en todos los casos.
 
+**Otros tipo de variable**
+
+Además de las anteriormente mencionadas existen las variables de tipo lista y objeto. Incluiremos este tipo de variables más adelante en los conceptos avanzados de la guía ya que para la mayoría de casos no necesitaremos utilizarlas.
+
+
+
+
+# Construyendo layout
 
 ## Box, Stack & Inline
 Estos son los tres componentes fundamentales que tienes que conocer para distribuir elementos con Mística.
@@ -153,3 +184,43 @@ Por ejemplo, puedo hacer que un tipo de ilustración diferente se muestre según
 
 [Ejemplo por marca → ](https://ibit.ly/WdMQ)
 
+
+## Estado
+
+El estado de un componente define, además de las props cómo se renderiza un componente en determinado momento. Por ejemplo, al hacer click sobre un botón su estado puede cambiar a un estado de carga.
+
+![useState](https://user-images.githubusercontent.com/44420072/210258052-58ab316e-e009-4081-b862-1cea47e1b3b0.gif)
+
+### `useState`
+
+En el ejemplo superior utilizamos el hook useState para actualizar el estado de nuestro componente
+
+```
+ const [isLoading, setIsLoading] = useState(false)
+```
+
+### `setState` y `getState`
+
+El estado de los componentes puede controlarse a través de los métodos `setState` y `getState`
+
+![setState](https://user-images.githubusercontent.com/44420072/210255077-b2528ee6-a8b6-4695-9c92-5cbc00b8178b.gif)
+
+
+
+
+## Funciones
+
+### Immediately Invoked Function Expression
+
+```
+{(() => {
+// …
+})()}
+```
+## Expresiones útiles
+
+### Operador ternario
+
+```
+expresión booleana ? valor si cierto : valor si falso
+```
