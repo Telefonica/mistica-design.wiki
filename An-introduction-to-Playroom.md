@@ -17,7 +17,7 @@ De todas formas, repasaremos conceptos básicos intentando no caer en explicacio
 # Índice
 **Básicos**
 - ¿Qué es Playroom?
-- Utilizando componentes de Mística
+- Component snippets, themes y screen widths
 - Elementos de un componente
 
 **Construyendo layout**
@@ -47,13 +47,22 @@ Playroom es un entorno de código orientado al diseño que permite la creación 
 
 Utilizamos esta herramienta para testear, construir y compartir diseños aplicados en el medio final.
 
-## Utilizando componentes de Mística
+## Component snippets, themes y screen widths
 
-![useMistica](https://user-images.githubusercontent.com/44420072/210259841-31ac8271-1f4a-49c7-b230-0a441b38c7eb.gif)
+El Playroom de Mística viene con una serie de funcionalidades predefinidas a las que se puede acceder a través de su menú.
+
+![usePlayroom](https://user-images.githubusercontent.com/44420072/210263265-f86810a5-cc5a-4dd8-bdbc-2cfbf9349cfe.gif)
+
+
+### Component snippets
 
 Desde el panel de Playroom puedes buscar y seleccionar snippets ya preparados de una gran mayoría de los componentes de Mística lo que te ahorrará mucho tiempo de prototipado.
 
 Estos snippets además pueden ayudarte a comprender cómo se utiliza cada uno de nuestros componentes.
+
+### Themes & screen widths
+
+Activando varios temas o varios tamaños de pantalla, puedes verlos en simultaneo así como definir desde la opción compartir, con qué tema quieres que se genere la URL.
 
 ## Elementos de un componente
 
