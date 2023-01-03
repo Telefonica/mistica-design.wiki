@@ -101,6 +101,8 @@ Preview tools ofrece diferentes configuraciones de customización como `floating
 
 Playroom utiliza JSX, una extensión de la sintaxis de Javascript. En este capítulo repasaremos conceptos básicos sobre esta sintaxis para que puedas comenzar cuanto antes a trabajar con la herramienta.
 
+Si quieres saber más acerca de JSX puedes consultar la [documentación oficial de React](https://es.reactjs.org/docs/introducing-jsx.html).
+
 ## Etiquetas
 
 Una etiqueta se usa para crear un elemento. Para diferenciar las etiquetas propias de HTML las etiquetas de componentes React siempre comienzan con letra mayúscula.
