@@ -130,7 +130,7 @@ La etiqueta utilizada para definir elementos de imagen no precisa de etiqueta de
 Las `props` son aquellos parámetros que definen cómo se va a renderizar el componente. Las props siempre se escriben el el mismo formato:
 
 ```
-nombre de la prop = { valor de la prop }
+nombreDeLaProp={valorDeLaProp}
 ```
 
 Pueden ser de varios tipos en función de su objetivo. Para entender esto en profundidad debemos conocer cuáles son los tipos de variables que existe en JavaScript. En ocasiones sólo un tipo de variable puede utilizarse como valor para la prop de un componente, veamos cada tipo con un ejemplo:
@@ -149,6 +149,7 @@ En nuestro componente `SnapCard` tenemos una `prop` llamada `title` a la que le 
 * Un string siempre tiene que ir entre comillas (es válido tanto usar comillas dobles como simples)
 * Cuando se utiliza un string como valor de una prop puede prescindirse de las llaves de apertura y cierre (`{}`)
 
+[Ver ejemplo en playroom →](https://rebrand.ly/50elab5)
 
 #### Number o variable de tipo numérico
 
@@ -160,6 +161,8 @@ En nuestro componente `SnapCard` tenemos una `prop` llamada `title` a la que le 
 
 
 En nuestro componente stack la prop `prop` llamada `space` sirve para espaciar sus elementos hijo en el eje vertical, el valor de esta propiedad es numérico y siempre se escribe entre llaves.
+
+[Ver ejemplo en playroom →](https://rebrand.ly/gd0crzv)
 
 #### Boolean o variable de tipo booleano
 
@@ -174,6 +177,8 @@ Las variables booleanas indican si algo es verdadero o falso. En el ejemplo supe
 
 * Si en un prop cuyo valor es de tipo booleano omitimos el valor, se colocará como verdadera por defecto
 * Un buen indicativo de que una prop espera un valor booleano es cómo se compone su nombre (`isInverse`, `isLoading`) aunque no aplica en todos los casos.
+
+[Ver ejemplo en playroom →](https://rebrand.ly/2nvcodz)
 
 #### Otros tipo de variable
 
