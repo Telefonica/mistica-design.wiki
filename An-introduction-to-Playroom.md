@@ -19,6 +19,7 @@ De todas formas, repasaremos conceptos básicos intentando no caer en explicacio
 - [¿Qué es Playroom?](#qué-es-playroom)
 - [Playroom defaults](#playroom-defaults)
 - [Preview & preview tools](#preview--preview-tools)
+- [Atajos de teclado](#atajos-de-teclado)
 
 **Básicos**
 - [Etiquetas](#etiquetas)
@@ -87,6 +88,13 @@ Añade al inicio de tu playroom lo siguiente:
 Preview tools ofrece diferentes configuraciones de customización como `floating` que oculta el menu dentro de una rueda de configuración o
 `showPlatformSelector` que muestra un selector de plataforma.
 
+## Atajos de teclado
+
+|:---------------- | :------------------- |
+| Formateo de código | <kbd>⌘</kbd> + <kbd>S</kbd> |
+| Abrir snippets | <kbd>⌘</kbd> + <kbd>K</kbd> |
+| Deshacer | <kbd>⌘</kbd> + <kbd>Z</kbd> |
+
 # Básicos
 
 
@@ -154,6 +162,12 @@ Las props se incluyen en la etiqueta de apertura de cada uno de los componentes:
 En el caso del componente avatar, podemos ver en el código de arriba dos props: `size`, `src`.
 
 [Ver ejemplo en playroom →](https://rebrand.ly/mn601rg)
+
+### Autocompletado de props en Playroom
+
+![props_autocomplete](https://user-images.githubusercontent.com/44420072/210398017-0bb4d8bf-60c7-4cf6-b319-28d7ae56e6f9.gif)
+
+Al crear un nuevo elemento en Playroom se nos sugiere la lista de propiedades disponibles para el componente. Esta lista aparece al pulsar <kbd>Space</kbd> en la etiqueta de apertura de un componente.
 
 ### Tipos de props
 
