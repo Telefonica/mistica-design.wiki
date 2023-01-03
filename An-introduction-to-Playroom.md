@@ -6,7 +6,7 @@ Es importante contar con unas nociones básicas de HTML, CSS y Javascript para e
 
 * [Learn HTML, Web.dev](https://web.dev/learn/html/)
 * [Learn CSS, Web.dev](https://web.dev/learn/css/) 
-* [Introduction to JavaScript, Codeacademy](https://www.codecademy.com/learn/introduction-to-javascript)
+* [Una reintroducción a JavaScript, MDN Web docs](https://developer.mozilla.org/es/docs/Web/JavaScript/Language_Overview)
 
 Su contenido es completamente gratuito y te proveerá de una buena base sobre la que se apoyan todos los conceptos que veremos a continuación. 
 
@@ -99,10 +99,11 @@ Preview tools ofrece diferentes configuraciones de customización como `floating
 
 # Básicos
 
+Playroom utiliza JSX, una extensión de la sintaxis de Javascript. En este capítulo repasaremos conceptos básicos sobre esta sintaxis para que puedas comenzar cuanto antes a trabajar con la herramienta.
 
 ## Etiquetas
 
-Una etiqueta se usa para crear un elemento. Para diferenciar las etiquetas propias de HTML las etiquetas en React siempre comienzan con letra mayúscula.
+Una etiqueta se usa para crear un elemento. Para diferenciar las etiquetas propias de HTML las etiquetas de componentes React siempre comienzan con letra mayúscula.
 
 ![etiquetas](https://user-images.githubusercontent.com/44420072/210240149-65c85264-db03-43aa-baeb-7bfe421c0700.gif)
 
@@ -112,13 +113,12 @@ Ejemplo de una etiqueta HTML:
 <p>Esta es la etiqueta usada para crear un párrafo</p>
 ```
 
-Ejemplo de una etiqueta en JSX <sup>1</sup>:
+Ejemplo de una etiqueta de un componente:
 
 ```
 <Text>Este es un componente custom de texto</Text>
 ```
 
-<sup>1</sup>: JSX es la sintaxis en la que se escribe React.
 
 Cuando un elemento tiene otros elementos hijo se utilizan etiquetas de apertura y cierre, la mayor diferencia entre las mismas es que la etiqueta de cierre contiene una barra inclinada tras el paréntesis angular (`</p>`). Hay casos en los que el elemento no puede tener elementos hijo y la etiqueta no precisa por tanto ser cerrada.
 
@@ -138,7 +138,7 @@ La etiqueta utilizada para definir elementos de imagen no precisa de etiqueta de
 
 ### Cierre automático de etiquetas
 
-Un elemento en React puede prescindir de etiqueta de cierre siempre y cuando no tenga hijos utilizando la siguiente sintaxis:
+Un elemento en JSX puede prescindir de etiqueta de cierre siempre y cuando no tenga hijos utilizando la siguiente sintaxis:
 
 ```
 <SnapCard/>
