@@ -90,6 +90,7 @@ Preview tools ofrece diferentes configuraciones de customización como `floating
 
 ## Atajos de teclado
 
+| Acción | Teclas |
 |:---------------- | :------------------- |
 | Formateo de código | <kbd>⌘</kbd> + <kbd>S</kbd> |
 | Abrir snippets | <kbd>⌘</kbd> + <kbd>K</kbd> |
