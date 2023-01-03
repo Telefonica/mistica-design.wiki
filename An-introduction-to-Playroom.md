@@ -21,7 +21,8 @@ De todas formas, repasaremos conceptos básicos intentando no caer en explicacio
 - [Preview & preview tools](#preview--preview-tools)
 
 **Básicos**
-- [Elementos de un componente](#elementos-de-un-componente)
+- [Etiquetas](#etiquetas)
+- [Props](#props)
 - [Estilos](#estilos)
 
 
@@ -89,9 +90,7 @@ Preview tools ofrece diferentes configuraciones de customización como `floating
 # Básicos
 
 
-## Elementos de un componente
-
-### Etiqueta
+## Etiquetas
 
 Una etiqueta se usa para crear un elemento. Para diferenciar las etiquetas propias de HTML las etiquetas en React siempre comienzan con letra mayúscula.
 
@@ -119,19 +118,44 @@ Un ejemplo:
 <img>
 ```
 
+### Elementos sin etiqueta de cierre
+
 La etiqueta utilizada para definir elementos de imagen no precisa de etiqueta de cierre ya que toda la información necesaria para renderizar la imagen se le provee a través de atributos HTML. Un ejemplo de atributo sería la fuente de donde el elemento debe extraer la información de la imagen.
 
 ```
 <img src="la fuente de la imagen">
 ```
 
-### Props
+### Cierre automático de etiquetas
+
+Un elemento en React puede prescindir de etiqueta de cierre siempre y cuando no tenga hijos utilizando la siguiente sintaxis:
+
+```
+<SnapCard/>
+```
+
+[Ver ejemplo en playroom →](https://rebrand.ly/58sy2hg)
+
+## Props
 
 Las `props` son aquellos parámetros que definen cómo se va a renderizar el componente. Las props siempre se escriben el el mismo formato:
 
 ```
 nombreDeLaProp={valorDeLaProp}
 ```
+
+Las props se incluyen en la etiqueta de apertura de cada uno de los componentes:
+
+![Screenshot 2023-01-03 at 16 26 48](https://user-images.githubusercontent.com/44420072/210387934-4ac861e5-2c57-4de9-92dc-39747d5a78bc.png)
+
+```
+<Avatar size={64} src="https://i.imgur.com/nRBEMMV.png"/>
+```
+En el caso del componente avatar, podemos ver en el código de arriba dos props: `size`, `src`.
+
+[Ver ejemplo en playroom →](https://rebrand.ly/mn601rg)
+
+### Tipos de props
 
 Pueden ser de varios tipos en función de su objetivo. Para entender esto en profundidad debemos conocer cuáles son los tipos de variables que existe en JavaScript. En ocasiones sólo un tipo de variable puede utilizarse como valor para la prop de un componente, veamos cada tipo con un ejemplo:
 
