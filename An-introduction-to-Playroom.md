@@ -22,7 +22,7 @@ De todas formas, repasaremos conceptos básicos intentando no caer en explicacio
 
 **Básicos**
 - Elementos de un componente
-- ~Estilos~
+- Estilos
 
 
 **Construyendo layout**
@@ -179,6 +179,47 @@ Las variables booleanas indican si algo es verdadero o falso. En el ejemplo supe
 
 Además de las anteriormente mencionadas existen las variables de tipo lista y objeto. Incluiremos este tipo de variables más adelante en los conceptos avanzados de la guía ya que para la mayoría de casos no necesitaremos utilizarlas.
 
+## Estilos
+
+### Clases
+
+Puede utilizarse la etiqueta `<style>` para incluir estilos al inicio del Playroom, esto nos permitirá acceder posteriormente a través del atributo `className` a las clases definidas dentro de esta etiqueta en otros elementos.
+
+![style_classes](https://user-images.githubusercontent.com/44420072/210356016-2dd846f5-ff5f-4f53-9bcc-57a80d58e75a.gif)
+
+```
+<style>
+  {`
+    .myClass{}
+  `}
+</style>
+
+<div className="myClass"></div>
+```
+
+
+### Estilos en línea
+
+El atributo `style` permite incluir estilos en línea en aquellas etiquetas custom que incluyamos en nuestro playroom. Para ello debemos convertir a camelCase cualquier propiedad de CSS que necesitemos (`grid-template-columns` → `gridTemplateColumns`). 
+
+El valor de la propiedad debe ir siempre entre comillas y cuando se listan varias propiedades, ir separadas por comas.
+
+```
+style={{
+  backgroundColor: "#fabada",
+  width: "100%"
+}}
+```
+
+![style_background](https://user-images.githubusercontent.com/44420072/210352287-e03690a1-dbf7-4cb4-8ddc-320d6c029670.gif)
+
+Puede accederse a [cualquiera de los colores](https://mistica-web.vercel.app/?path=/story/utilities-skinvars--skin-vars) de mística a través de `colors`:
+
+```
+colors.nombreDelColor
+```
+
+[Ver ejemplo en playroom →](https://rebrand.ly/enphrfu)
 
 
 
