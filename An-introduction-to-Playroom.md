@@ -23,6 +23,7 @@ De todas formas, repasaremos conceptos básicos intentando no caer en explicacio
 
 **Básicos**
 - [Etiquetas](#etiquetas)
+- [Children](#children)
 - [Props](#props)
 - [Estilos](#estilos)
 
@@ -144,6 +145,48 @@ Un elemento en React puede prescindir de etiqueta de cierre siempre y cuando no 
 ```
 
 [Ver ejemplo en playroom →](https://rebrand.ly/58sy2hg)
+
+## Children
+
+Todo aquello que se encuentre entre las etiquetas de apertura y cierre de un elemento se considera hijo del mismo. En JSX pueden coexistir varios tipos de children:
+
+
+### Cadenas de literales
+
+```
+<Text>Esto es una cadena de literales</Text>
+```
+
+
+### Otros elementos JSX
+
+
+```
+<Inline>
+  <Chip>Filtro 1</Chip>
+  <Chip>Filtro 2</Chip>
+</Inline>
+```
+
+En JSX, al igual que en HTML, puedes mezclar cadenas de literales con elementos JSX.
+
+```
+<Stack>
+  Esto es un texto
+  <TextLink>Esto es un link</TextLink>
+</Stack>
+```
+
+[Ver ejemplo en playroom →](https://rebrand.ly/e13jw2d)
+
+
+#### Otros tipos
+
+Los siguientes tipos de children se tocarán en profundidad en el apartado avanzado de esta guía:
+
+* Expresiones javascript
+* Funciones
+
 
 ## Props
 
