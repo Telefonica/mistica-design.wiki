@@ -18,11 +18,11 @@ De todas formas, repasaremos conceptos básicos intentando no caer en explicacio
 **Introducción**
 - [¿Qué es Playroom?](#qué-es-playroom)
 - [Playroom defaults](#playroom-defaults)
-- [Preview & preview tools](#preview-&-preview-tools)
+- [Preview & preview tools](#preview--preview-tools)
 
 **Básicos**
-- Elementos de un componente
-- Estilos
+- [Elementos de un componente](#elementos-de-un-componente)
+- [Estilos](#estilos)
 
 
 **Construyendo layout**
@@ -197,6 +197,7 @@ Puede utilizarse la etiqueta `<style>` para incluir estilos al inicio del Playro
 <div className="myClass"></div>
 ```
 
+[Ver ejemplo en playroom →](https://rebrand.ly/dspc38z)
 
 ### Estilos en línea
 
