@@ -180,7 +180,7 @@ En JSX, al igual que en HTML, puedes mezclar cadenas de literales con elementos 
 [Ver ejemplo en playroom →](https://rebrand.ly/e13jw2d)
 
 
-#### Otros tipos
+### Otros tipos
 
 Los siguientes tipos de children se tocarán en profundidad en el apartado avanzado de esta guía:
 
