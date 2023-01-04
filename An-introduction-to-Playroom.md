@@ -28,6 +28,10 @@ De todas formas, repasaremos conceptos básicos intentando no caer en explicacio
 - [Estilos](#estilos)
 - [Theme variant](#theme-variant)
 
+**Lógicas**
+- [Según el tamaño de pantalla](#screen-size)
+- [Según la marca](#brand)
+- ~Según el tema (light & dark mode)~
 
 **Construyendo layout**
 - [Responsive layout](#responsive-layout)
@@ -35,12 +39,6 @@ De todas formas, repasaremos conceptos básicos intentando no caer en explicacio
 - [Box, Stack & Inline](#box-stack--inline)
 - [Carousel](#carousel)
 - ~Composiciones de página con Box, Stack & Inline~
-
-
-**Lógicas**
-- Según el tamaño de pantalla
-- Según la marca
-- ~Según el tema (light & dark mode)~
 
 **Avanzado**
 -  Estado
