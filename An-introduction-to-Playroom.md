@@ -32,7 +32,8 @@ De todas formas, repasaremos conceptos básicos intentando no caer en explicacio
 **Construyendo layout**
 - [Responsive layout](#responsive-layout)
 - [Grid layout](#grid-layout)
-- Box, Stack & Inline
+- [Box, Stack & Inline](#box-stack--inline)
+- [Carousel](#carousel)
 - ~Composiciones de página con Box, Stack & Inline~
 
 
@@ -327,6 +328,33 @@ El componente `ThemeVariant` crea un contexto `inverse` en el que los estilos de
 ```
 [Ver ejemplo en Playroom →](https://rebrand.ly/21w9u0h)
 
+# Lógicas
+
+Para comprender los ejemplos de lógicas que se abordarán en esta sección es importante conocer dos conceptos:
+
+* [Operador ternario](https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Operators/Conditional_Operator)
+* [Sentencia if...else](https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Statements/if...else)
+
+## Screen size
+Puedes decidir tener propiedades diferentes por tipología de pantalla.
+
+`isDesktopOrBigger` `isMobile` `isTablet` `isTabletOrBigger` `isTabletOrSmaller` `isDesktopOrBigger`
+
+[+ info](https://mistica-web.vercel.app/?path=/story/hooks-usescreensize--use-screen-size)
+
+De esta manera puedo decir que en tamaños desktop exista un espacio de 32 y en el resto de 16.
+También puedo mostrar un texto (o cualquier cosa) diferente según el tamaño de pantalla.
+
+[Ejemplo por screen size →](https://ibit.ly/_6o6)
+
+## Brand
+Puedes mostrar decisiones según la marca a la que esté aplicando.
+
+Por ejemplo, puedo hacer que un tipo de ilustración diferente se muestre según la marca a la que aplique.
+
+[Ejemplo por marca → ](https://ibit.ly/WdMQ)
+
+
 # Construyendo layout
 
 ## Responsive layout
@@ -380,7 +408,13 @@ El contenido que va dentro del grid se indica a través de las props `left` y `r
 <GridLayout template="8+4" left={content} right={content}/>
 ```
 
-[Ver ejemplo en Playroom →](https://rebrand.ly/elci4sj)
+Para indicar el espaciado vertical entre bloques de contenido en la versión mobile existe la prop `verticalSpace`:
+
+```
+<GridLayout template="8+4" left={content} right={content} verticalSpace={32}/>
+```
+
+[Ver ejemplo en Playroom →](https://rebrand.ly/wphekwb)
 
 
 ## Box, Stack & Inline
@@ -403,25 +437,22 @@ Igual que el `stack`, apila elementos pero horizontalmente.
 
 [Ejemplo de Inline con otro tipo de espaciado →](https://mistica-web.vercel.app/playroom#?code=N4Igxg9gJgpiBcJgHoBUACAjAOnQUQBt0AeABQIEMwYALCA2AJ3WQD50YBndAVwDt0kALYAHCHxh8ALjHQiKjCnMY8YAIwrdUyAL4AdPigwAmXKRXqlSsBSFqAlgvQEI3TADZ0sdJ3nUvMET2fATBsvKKHNKSTOgAjjwAl%2BgQYDyMjLLa%2BnzEAJIhYT5%2BMAC8wB46rAboJORUtPSxbDV1lNR0DDDMLbnIBaES1XwGRugAzLgAgkGFEs7hqrDcsGD2zAmynOEKsi7cgTBCklKuguLoeiC%2BDQC0ajBSAO4wklcBzkqc9gDmPPYnWRCCgSSIACkC51E4kBAQe6BkoN4AhBYDo6AAZvYAFYQACU6GyBnycy2JVKVwez1eIxAw1qZHajS6zCe9igUho5UwAAYeToWPS2g1OrE2RyuRU%2BQLesR%2BqThiTBmSGhSQAoIPwoFchYyRU1uuhxZzudLBa09R0Daz2SapfzzX0BmFFc75jdqGqYAA3SQEACeOot9StLKNtslvIdvQZIeZYojpujivlyuGIAANCBOUcuAgANogACyEG99k4UgUIAAulnjTROAXxu4edWdEA)
 
-# Lógicas
-## Screen size
-Puedes decidir tener propiedades diferentes por tipología de pantalla.
+## Carousel
 
-`isDesktopOrBigger` `isMobile` `isTablet` `isTabletOrBigger` `isTabletOrSmaller` `isDesktopOrBigger`
+El componente `Carousel` permite organizar contenido horizontalmente excediendo los límites del viewport.
 
-[+ info](https://mistica-web.vercel.app/?path=/story/hooks-usescreensize--use-screen-size)
+Para controlar el contenido del carousel utilizaremos las props `items` e `itemsPerPage`:
 
-De esta manera puedo decir que en tamaños desktop exista un espacio de 32 y en el resto de 16.
-También puedo mostrar un texto (o cualquier cosa) diferente según el tamaño de pantalla.
+```
+<Carousel items={[Lista de items]} itemsPerPage={2}/>
+```
+[Ver ejemplo en Playroom →](https://rebrand.ly/53d0uwn)
 
-[Ejemplo por screen size →](https://ibit.ly/_6o6)
 
-## Brand
-Puedes mostrar decisiones según la marca a la que esté aplicando.
+Combinando algunos de los conceptos ya vistos podemos iterar sobre un componente modificado su contenido en función de la posición de su posición en el array.
 
-Por ejemplo, puedo hacer que un tipo de ilustración diferente se muestre según la marca a la que aplique.
+[Ver ejemplo en Playroom →](https://rebrand.ly/dfmigkb)
 
-[Ejemplo por marca → ](https://ibit.ly/WdMQ)
 
 
 # Avanzado
