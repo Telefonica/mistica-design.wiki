@@ -26,12 +26,15 @@ De todas formas, repasaremos conceptos básicos intentando no caer en explicacio
 - [Children](#children)
 - [Props](#props)
 - [Estilos](#estilos)
+- [Theme variant](#theme-variant)
 
 
 **Construyendo layout**
+- [Responsive layout](#responsive-layout)
+- [Grid layout](#grid-layout)
 - Box, Stack & Inline
 - ~Composiciones de página con Box, Stack & Inline~
-- ~Responsive layout~
+
 
 **Lógicas**
 - Según el tamaño de pantalla
@@ -105,7 +108,7 @@ Si quieres saber más acerca de JSX puedes consultar la [documentación oficial 
 
 ## Etiquetas
 
-Una etiqueta se usa para crear un elemento. Para diferenciar las etiquetas propias de HTML las etiquetas de componentes React siempre comienzan con letra mayúscula.
+Una etiqueta se usa para crear un elemento. Para diferenciar las etiquetas propias de HTML las etiquetas de componentes React **siempre comienzan con letra mayúscula y utilizan una notación camelCase**.
 
 ![etiquetas](https://user-images.githubusercontent.com/44420072/210240149-65c85264-db03-43aa-baeb-7bfe421c0700.gif)
 
@@ -311,9 +314,74 @@ colors.nombreDelColor
 
 [Ver ejemplo en playroom →](https://rebrand.ly/enphrfu)
 
+## Theme variant
 
+![theme_inverse](https://user-images.githubusercontent.com/44420072/210542968-6460d343-febc-4866-adf4-53bc5ab6eceb.gif)
+
+El componente `ThemeVariant` crea un contexto `inverse` en el que los estilos de sus hijos se adaptan para renderizarse con el contraste correcto. Para entender mejor que es un contexto inverse puedes consultar nuestra [documentación de theming](https://brandfactory.telefonica.com/document/1846#/fundamentals/theming).
+
+```
+<ThemeVariant isInverse>
+  {contenido}
+</ThemeVariant>
+```
+[Ver ejemplo en Playroom →](https://rebrand.ly/21w9u0h)
 
 # Construyendo layout
+
+## Responsive layout
+
+![layout_responsive](https://user-images.githubusercontent.com/44420072/210536892-5e07c565-4eb7-444c-98ee-5532ac75428a.gif)
+
+El componente `ResponsiveLayout` proporciona márgenes al contenido en función del tamaño del viewport
+
+```
+<ResponsiveLayout>
+  {Tu contenido}
+</ResponsiveLayout>
+```
+
+[Ver ejemplo en Playroom →](https://rebrand.ly/8qnsdjo)
+
+Además, puedes indicarle al componente si es `inverse`:
+
+```
+<ResponsiveLayout isInverse>
+  {Tu contenido}
+</ResponsiveLayout>
+```
+o que tenga un `backgroundColor` específico:
+
+```
+<ResponsiveLayout backgroundColor={colors.backgroundAlternative}>
+  {Tu contenido}
+</ResponsiveLayout>
+```
+
+[Ver ejemplo en Playroom →](https://rebrand.ly/51h6mol)
+
+
+## Grid layout
+
+El componente GridLayout sirve para organizar el contenido en columnas de ancho variable siguiendo unas templates predefinidas que se reajustan automáticamente en función del viewport.
+
+![layout_grid](https://user-images.githubusercontent.com/44420072/210546735-c1f7e3db-2428-4551-be6b-cb882bb1fae8.gif)
+
+
+Para utilizar las templates del componente usaremos la prop `template`:
+
+```
+<GridLayout template="8+4"/>
+```
+
+El contenido que va dentro del grid se indica a través de las props `left` y `right`:
+
+```
+<GridLayout template="8+4" left={content} right={content}/>
+```
+
+[Ver ejemplo en Playroom →](https://rebrand.ly/elci4sj)
+
 
 ## Box, Stack & Inline
 Estos son los tres componentes fundamentales que tienes que conocer para distribuir elementos con Mística.
