@@ -31,7 +31,7 @@ De todas formas, repasaremos conceptos básicos intentando no caer en explicacio
 **Lógicas**
 - [Según el tamaño de pantalla](#screen-size)
 - [Según la marca](#brand)
-- ~Según el tema (light & dark mode)~
+- [Según si es light o dark mode](#light-or-dark-modes)
 
 **Construyendo layout**
 - [Responsive layout](#responsive-layout)
@@ -328,9 +328,10 @@ El componente `ThemeVariant` crea un contexto `inverse` en el que los estilos de
 
 # Lógicas
 
-Para comprender los ejemplos de lógicas que se abordarán en esta sección es importante conocer dos conceptos:
+Para comprender los ejemplos de lógicas que se abordarán en esta sección es importante conocer los siguientes conceptos:
 
 * [Operador ternario](https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Operators/Conditional_Operator)
+* [Operador de igualdad](https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Operators/Strict_equality)
 * [Sentencia if...else](https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Statements/if...else)
 
 ## Screen size
@@ -343,15 +344,58 @@ Puedes decidir tener propiedades diferentes por tipología de pantalla.
 De esta manera puedo decir que en tamaños desktop exista un espacio de 32 y en el resto de 16.
 También puedo mostrar un texto (o cualquier cosa) diferente según el tamaño de pantalla.
 
-[Ejemplo por screen size →](https://ibit.ly/_6o6)
+Podemos utilizar dentro de la prop de un componente un operador ternario para evaluar si nos encontramos en un tamaño de pantalla o no y asignar un valor en consecuencia:
+
+```
+<Box padding={isDesktopOrBigger ? 40 : 16}>
+```
+
+renderizar diferente contenido:
+
+```
+<Text3>{isDesktopOrBigger ? "Desktop" : "Mobile"}</Text3>
+```
+
+o renderizar componentes diferentes :
+
+```
+{isDesktopOrBigger ? <Text10>Texto</Text10> : <Text4>Texto</Text4>}
+```
+
+[Ver ejemplo en Playroom →](https://rebrand.ly/g7oe2b3)
+
 
 ## Brand
-Puedes mostrar decisiones según la marca a la que esté aplicando.
 
-Por ejemplo, puedo hacer que un tipo de ilustración diferente se muestre según la marca a la que aplique.
+A través de `theme.skinName` podemos obtener la marca(s) que se están utilizando. Esto nos permite realizar modificaciones por marca.
 
-[Ejemplo por marca → ](https://ibit.ly/WdMQ)
+Las marcas soportadas por mística son: `Movistar`, `Telefonica`, `O2`, `Vivo` y `Blau`
 
+Por ejemplo, se podría mostrar una ilustración diferente en función la marca a la que aplique utilizando una sentencia if...else:
+
+```
+if (theme.skinName === "Movistar") {
+      return (...);
+    }
+if (theme.skinName === "Vivo") {
+     return (...);
+    }
+return ("No hay ilustración")
+```
+
+u mostrar un elemento para una marca en concreto utilizando un operador ternario:
+
+```
+<Text2>{theme.skinName === "Movistar" ? "Es Movistar" : "No es Movistar"}</Text2>
+```
+
+[Ver ejemplo en Playroom →](https://rebrand.ly/134r5xp)
+
+## Light or dark modes
+
+A través de `theme.isDarkMode` podemos obtener información del modo en el que nos encontramos
+
+[Ver ejemplo en Playroom →](https://rebrand.ly/relnvmx)
 
 # Construyendo layout
 
@@ -487,10 +531,5 @@ El estado de los componentes puede controlarse a través de los métodos `setSta
 // …
 })()}
 ```
-## Expresiones útiles
 
-### Operador ternario
 
-```
-expresión booleana ? valor si cierto : valor si falso
-```
