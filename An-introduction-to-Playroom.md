@@ -488,13 +488,7 @@ Para controlar el contenido del carousel utilizaremos las props `items` e `items
 ```
 <Carousel items={[Lista de items]} itemsPerPage={2}/>
 ```
-[Ver ejemplo en Playroom →](https://rebrand.ly/53d0uwn)
-
-
-Combinando algunos de los conceptos ya vistos podemos iterar sobre un componente modificado su contenido en función de la posición de su posición en el array.
-
-[Ver ejemplo en Playroom →](https://rebrand.ly/dfmigkb)
-
+[Ver ejemplo en Playroom →](https://rebrand.ly/4gbmti6)
 
 
 # Avanzado
@@ -521,10 +515,11 @@ El estado de los componentes puede controlarse a través de los métodos `setSta
 
 
 
-
 ## Funciones
 
 ### Immediately Invoked Function Expression
+
+Es una función que se ejecuta nada mas ser definida. Las variables definidas dentro de esta función son descartadas tras su ejecución.
 
 ```
 {(() => {
@@ -532,4 +527,24 @@ El estado de los componentes puede controlarse a través de los métodos `setSta
 })()}
 ```
 
+Podemos usar esta función para definir una constante que utilizaremos luego dentro de la prop de nuestro componente:
 
+[Ver ejemplo en Playroom →](https://rebrand.ly/pav1x9p)
+
+
+### Iterando con arrays
+
+Para evitar duplicación de código podemos utilizar el método Array.from y una función para duplicar automáticamente elementos:
+
+```
+{Array.from({ length: n }, (_, idx) => (
+     //...
+))}
+```
+
+[Ver ejemplo en Playroom →](https://rebrand.ly/rdmk0tx)
+
+
+En el caso de que necesitemos modificar las propiedades de cada uno de los elementos de nuestro array de manera independiente podemos hacerlo combinando conceptos vistos anteriormente:
+
+[Ver ejemplo en Playroom →](https://rebrand.ly/bibj1j0)
