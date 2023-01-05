@@ -38,12 +38,13 @@ De todas formas, repasaremos conceptos básicos intentando no caer en explicacio
 - [Grid layout](#grid-layout)
 - [Box, Stack & Inline](#box-stack--inline)
 - [Carousel](#carousel)
-- ~Composiciones de página con Box, Stack & Inline~
+- [Composiciones de página]
 
 **Avanzado**
--  Estado
--  ~Funciones~
--  ~Operadores~
+
+- [Funciones](#funciones)
+- [Manejando estados](#manejando-estados)
+- [Iterando con arrays](#iterando-con-arrays)
 -  ~Crear nuevos componentes~
 
 ---
@@ -493,6 +494,26 @@ Para controlar el contenido del carousel utilizaremos las props `items` e `items
 
 # Avanzado
 
+## Funciones
+
+### Immediately Invoked Function Expression
+
+Es una función que se ejecuta nada mas ser definida. Las variables definidas dentro de esta función son descartadas tras su ejecución.
+
+```
+{(() => {
+// …
+})()}
+```
+
+### Argumentos
+
+
+
+Podemos usar esta función para definir una constante que utilizaremos luego dentro de la prop de nuestro componente:
+
+[Ver ejemplo en Playroom →](https://rebrand.ly/pav1x9p)
+
 ## Estado
 
 El estado de un componente define, además de las props cómo se renderiza un componente en determinado momento. Por ejemplo, al hacer click sobre un botón su estado puede cambiar a un estado de carga.
@@ -512,24 +533,6 @@ En el ejemplo superior utilizamos el hook useState para actualizar el estado de 
 El estado de los componentes puede controlarse a través de los métodos `setState` y `getState`
 
 ![setState](https://user-images.githubusercontent.com/44420072/210255077-b2528ee6-a8b6-4695-9c92-5cbc00b8178b.gif)
-
-
-
-## Funciones
-
-### Immediately Invoked Function Expression
-
-Es una función que se ejecuta nada mas ser definida. Las variables definidas dentro de esta función son descartadas tras su ejecución.
-
-```
-{(() => {
-// …
-})()}
-```
-
-Podemos usar esta función para definir una constante que utilizaremos luego dentro de la prop de nuestro componente:
-
-[Ver ejemplo en Playroom →](https://rebrand.ly/pav1x9p)
 
 
 ### Iterando con arrays
