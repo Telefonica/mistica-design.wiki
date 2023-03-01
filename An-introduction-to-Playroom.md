@@ -45,7 +45,7 @@ De todas formas, repasaremos conceptos básicos intentando no caer en explicacio
 - [Funciones](#funciones)
 - [Manejando estados](#manejando-estados)
 - [Iterando con arrays](#iterando-con-arrays)
--  ~Crear nuevos componentes~
+- [Crear nuevos componentes](#crear-nuevos-componentes)
 
 ---
 # Introducción
@@ -551,3 +551,8 @@ Para evitar duplicación de código podemos utilizar el método Array.from y una
 En el caso de que necesitemos modificar las propiedades de cada uno de los elementos de nuestro array de manera independiente podemos hacerlo combinando conceptos vistos anteriormente:
 
 [Ver ejemplo en Playroom →](https://rebrand.ly/bibj1j0)
+
+## Crear nuevos componentes
+
+https://rebrand.ly/5cjmmfw
+
