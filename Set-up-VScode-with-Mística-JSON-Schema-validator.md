@@ -21,7 +21,7 @@ Si quieres que te aparezcan errores de formato y de reglas no permitidas en los 
         "/telefonica.json",
         "/vivo.json",
       ],
-      "url": "./tokens/schema/skin-schema.json"
+      "url": "/Users/USERNAME/PATH TO MISTICA-DESIGN/mistica-design/tokens/schema/skin-schema.json"
     },
   ]
 }
