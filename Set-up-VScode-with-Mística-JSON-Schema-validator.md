@@ -14,7 +14,6 @@ Si quieres que te aparezcan errores de formato y de reglas no permitidas en los 
     {
       "fileMatch": [
         "/blau.json",
-        "/o2-classic.json",
         "/movistar.json",
         "/movistar-classic.json",
         "/o2.json",
